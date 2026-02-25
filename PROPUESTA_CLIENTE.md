@@ -582,12 +582,50 @@ Características del diseño:
 | Hosting + DB + Imágenes | Gratis (solo pagas comisión al vender) |
 | Dominio propio | ~$200-300 MXN/año |
 
-### Lo que se puede agregar después:
-- Asistente de voz con IA (ElevenLabs)
-- Cuentas de cliente con historial
-- Programa de referidos
-- Más automatizaciones de proveedores
+---
+
+## Inversión (Precio Amigo)
+
+Te voy a ser muy transparente con los costos. El valor de mercado de un proyecto como este, con todo lo que incluye, está entre **$40,000 y $80,000 MXN** dependiendo de la agencia o freelancer que contrates. Pero como eres mi amigo, te estoy ofreciendo un precio especial que no le doy a nadie más. Mi objetivo es que arranques con todo y que el resultado hable por sí solo.
+
+Aquí te desgloso cada módulo para que tú decidas qué quieres y qué no:
+
+### Desglose por módulo
+
+| # | Módulo | ¿Qué incluye? | Precio amigo |
+|---|---|---|---|
+| 1 | **Tu Tienda Online (E-commerce)** | Homepage, catálogo, páginas de producto con video embebido, diseño responsive, SEO, dominio y hosting incluidos | **$5,000 MXN** |
+| 2 | **Panel de Administrador** | Dashboard con métricas, gestión de productos (subir fotos, precios, categorías), gestión de pedidos con panel de fulfillment, gestión de clientes, configuración de la tienda | **$2,500 MXN** |
+| 3 | **Procesadores de Pago** | MercadoPago (tarjeta, OXXO, SPEI, Mercado Crédito) + Stripe (tarjetas nacionales e internacionales, Apple Pay, Google Pay) | **$2,500 MXN** |
+| 4 | **Email Marketing y Promociones** | Captura de suscriptores (popup + footer + checkout), envío de newsletters y campañas, códigos de descuento (%, fijo, con límites y fechas), badges de oferta | **$2,500 MXN** |
+| 5 | **Automatizaciones WhatsApp + Telegram** | Confirmación de compra y rastreo por WhatsApp al cliente, notificaciones de nuevas órdenes a ti por WhatsApp y Telegram, bot de Telegram que publica productos nuevos y ofertas automáticamente al canal | **$5,000 MXN** |
+| 6 | **Asistente de Voz con IA (ElevenLabs)** | Chatbot de voz con IA que responde preguntas, recomienda productos y atiende a tus clientes 24/7. Cuentas de cliente con historial de compras y lista de deseos. Programa de referidos | **$2,500 MXN** |
+
+### Mi recomendación
+
+Los módulos **1, 2 y 3** son los esenciales. Sin ellos no hay tienda, no hay forma de administrarla, y no hay forma de cobrar. Con esos tres ya tienes un negocio funcional:
+
+| Lo esencial (Módulos 1 + 2 + 3) | **$10,000 MXN + IVA** |
+|---|---|
+
+Los módulos 4, 5 y 6 son los que llevan tu negocio al siguiente nivel. Cada uno agrega una capa de profesionalismo, automatización y alcance que te diferencia de cualquier otro creador de contenido:
+
+| Paquete Completo (Todos los módulos) | **$20,000 MXN + IVA** |
+|---|---|
+
+### Tabla resumen
+
+| Opción | Módulos incluidos | Precio |
+|---|---|---|
+| **Esencial** | Tienda + Admin + Pagos | $10,000 + IVA |
+| **Esencial + Marketing** | Los 3 esenciales + Email Marketing | $12,500 + IVA |
+| **Esencial + Automatización** | Los 3 esenciales + WhatsApp/Telegram | $15,000 + IVA |
+| **Completo** | Todos los módulos | **$20,000 + IVA** |
+
+*Nota: Estos precios son exclusivos para ti como precio amigo. Incluyen dominio y hosting. El único costo recurrente que tendrás será la comisión por venta de MercadoPago/Stripe (~3.6%) y la renovación anual de tu dominio (~$200-300 MXN/año).*
+
+**Tú me dices qué módulos quieres y arrancamos.**
 
 ---
 
-*Esta propuesta contempla el desarrollo completo de la plataforma en 7 fases, desde la estructura base hasta automatizaciones avanzadas. El objetivo es entregarte una herramienta profesional que no solo te genere más ingresos que los afiliados, sino que te posicione como un creador de contenido con una marca sólida y un negocio real detrás de tus videos.*
+*Esta propuesta contempla el desarrollo completo de la plataforma, desde la estructura base hasta automatizaciones avanzadas con inteligencia artificial. El objetivo es entregarte una herramienta profesional que no solo te genere más ingresos que los afiliados, sino que te posicione como un creador de contenido con una marca sólida y un negocio real detrás de tus videos.*
